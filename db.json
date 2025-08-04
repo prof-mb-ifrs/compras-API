@@ -1,0 +1,168 @@
+{ "Compras": [
+    {
+    "nome": "Carlos",
+    "sobrenome": "Ribas",
+    "email": "x@y.z",
+    "genero": "M",
+    "cidade": "Farroupilha",
+    "pais": "Brasil",
+    "valor": "1537.7",
+    "cartao": "VISA",
+    "depto": "esportes"
+    },
+    {
+    "nome": "Marta",
+    "sobrenome": "Tronca",
+    "email": "a@y.z",
+    "genero": "F",
+    "cidade": "Toronto",
+    "pais": "Canada",
+    "valor": "254.7",
+    "cartao": "VISA",
+    "depto": "esportes"
+    },
+    {
+    "nome": "Paulo",
+    "sobrenome": "Falcão",
+    "email": "b@y.z",
+    "genero": "M",
+    "cidade": "Londres",
+    "pais": "UK",
+    "valor": "2300.7",
+    "cartao": "VISA",
+    "depto": "calcados"
+    },
+    {
+    "nome": "Ana",
+    "sobrenome": "Loureiro",
+    "email": "c@y.z",
+    "genero": "F",
+    "cidade": "Sao Paulo",
+    "pais": "Brasil",
+    "valor": "3589.7",
+    "cartao": "no",
+    "depto": "esportes"
+    },
+    {
+    "nome": "Marta",
+    "sobrenome": "Hoff",
+    "email": "d@y.z",
+    "genero": "F",
+    "cidade": "Nova York",
+    "pais": "EUA",
+    "valor": "938.7",
+    "cartao": "VISA",
+    "depto": "esportes"
+    },
+    {
+    "nome": "Augusto",
+    "sobrenome": "Let",
+    "email": "xe@y.z",
+    "genero": "M",
+    "cidade": "Quebec",
+    "pais": "Canada",
+    "valor": "456.7",
+    "cartao": "VISA",
+    "depto": "esportes"
+    },
+    {
+    "nome": "Gisele",
+    "sobrenome": "Bint",
+    "email": "xf@y.z",
+    "genero": "F",
+    "cidade": "Florianopolis",
+    "pais": "Brasil",
+    "valor": "2745.7",
+    "cartao": "VISA",
+    "depto": "esportes"
+    },
+    {
+    "nome": "Magali",
+    "sobrenome": "Silva",
+    "email": "Y@x.y",
+    "genero": "F",
+    "cidade": "Caxias do Sul",
+    "pais": "Brasil",
+    "valor": "2500",
+    "cartao": "MASTER",
+    "depto": "calçados"
+    },
+    {
+    "nome": "Hector",
+    "sobrenome": "Babenco",
+    "email": "g@x.y",
+    "genero": "M",
+    "cidade": "Sao Francisco",
+    "pais": "EUA",
+    "valor": "3000",
+    "cartao": "VISA",
+    "depto": "calçados"
+    },
+    {
+    "nome": "Hugo",
+    "sobrenome": "Grant",
+    "email": "h@x.y",
+    "genero": "M",
+    "cidade": "Birmingham",
+    "pais": "UK",
+    "valor": "3751.8",
+    "cartao": "MASTER",
+    "depto": "calçados"
+    },
+    {
+    "nome": "Laura",
+    "sobrenome": "Strogs",
+    "email": "i@x.y",
+    "genero": "F",
+    "cidade": "Bento Goncalves",
+    "pais": "Brasil",
+    "valor": "789",
+    "cartao": "no",
+    "depto": "calçados"
+    },
+    {
+    "nome": "Kely",
+    "sobrenome": "Goncalves",
+    "email": "j@x.y",
+    "genero": "F",
+    "cidade": "Rio de Janeiro",
+    "pais": "Brasil",
+    "valor": "9345.6",
+    "cartao": "VISA",
+    "depto": "calçados"
+    },
+    {
+    "nome": "Alberto",
+    "sobrenome": "Fuji",
+    "email": "k@x.y",
+    "genero": "M",
+    "cidade": "Lima",
+    "pais": "Peru",
+    "valor": "734",
+    "cartao": "MASTER",
+    "depto": "calçados"
+    },
+    {
+    "nome": "Lionel",
+    "sobrenome": "Messi",
+    "email": "l@x.y",
+    "genero": "M",
+    "cidade": "Buenos Aires",
+    "pais": "Argentina",
+    "valor": "6437.65",
+    "cartao": "VISA",
+    "depto": "calçados"
+    },
+    {
+    "nome": "John",
+    "sobrenome": "Tavares",
+    "email": "J@x.y",
+    "genero": "M",
+    "cidade": "Boston",
+    "pais": "EUA",
+    "valor": "750",
+    "cartao": "no",
+    "depto": "cozinha"
+    }
+]
+}
